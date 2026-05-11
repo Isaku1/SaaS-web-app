@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 0 0% 99%;
+  --foreground: 224 14% 11%;
+  --card: 0 0% 100%;
+  --card-foreground: 224 14% 11%;
+  --border: 220 15% 88%;
+  --input: 220 15% 88%;
+  --ring: 212 100% 50%;
+  --primary: 212 100% 50%;
+  --primary-foreground: 0 0% 100%;
+  --muted: 220 20% 95%;
+  --muted-foreground: 222 9% 43%;
+  --accent: 174 62% 47%;
+  --accent-foreground: 180 25% 10%;
+}
+
+.dark {
+  --background: 224 16% 9%;
+  --foreground: 210 20% 96%;
+  --card: 224 15% 13%;
+  --card-foreground: 210 20% 96%;
+  --border: 220 12% 22%;
+  --input: 220 12% 22%;
+  --ring: 212 100% 60%;
+  --primary: 212 100% 60%;
+  --primary-foreground: 224 16% 9%;
+  --muted: 224 14% 17%;
+  --muted-foreground: 220 12% 70%;
+  --accent: 174 62% 52%;
+  --accent-foreground: 180 25% 10%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", sans-serif;
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+::selection {
+  background: rgba(0, 122, 255, 0.18);
+}
